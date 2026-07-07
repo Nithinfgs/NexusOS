@@ -1,5 +1,8 @@
 # NexusOS (NovaOS) — Digital Garden
 
+https://sparkling-mandazi-577a0d.netlify.app/
+
+
 A fully self-contained, single-file browser-based desktop OS simulation featuring an AI assistant, an in-memory virtual file system, rich-text note editing, task calendar, dynamic automation rules, habit tracking, and more—all wrapped in a beautifully styled, nature-inspired, soft botanical "digital garden" design.
 
 ---
